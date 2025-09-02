@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Colors - Warm, appetizing tones */
+  --primary-orange: #FF6B35;      /* Vibrant orange - main brand color */
+  --primary-red: #E63946;         /* Rich red - secondary brand color */
+  
+  /* Secondary Colors - Supporting palette */
+  --secondary-yellow: #FFD23F;    /* Warm yellow for highlights */
+  --secondary-cream: #FFF8E7;     /* Soft cream for backgrounds */
+  --secondary-brown: #8B4513;     /* Deep brown for text/accents */
+  
+  /* Accent Colors - For CTAs and special elements */
+  --accent-green: #2E8B57;        /* Fresh green for success/positive */
+  --accent-blue: #1E90FF;         /* Bright blue for links/info */
+  
+  /* Neutral Colors - For text and backgrounds */
+  --neutral-white: #FFFFFF;       /* Pure white */
+  --neutral-light: #F8F9FA;       /* Light gray background */
+  --neutral-medium: #6C757D;      /* Medium gray for secondary text */
+  --neutral-dark: #212529;        /* Dark gray for primary text */
+  --neutral-black: #000000;       /* Pure black */
+  
+  /* Semantic Colors */
+  --success: var(--accent-green);
+  --warning: var(--secondary-yellow);
+  --error: var(--primary-red);
+  --info: var(--accent-blue);
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--primary-orange), var(--primary-red));
+  --gradient-secondary: linear-gradient(135deg, var(--secondary-yellow), var(--primary-orange));
+  --gradient-warm: linear-gradient(135deg, var(--secondary-cream), var(--secondary-yellow));
+  
+  /* Shadows */
+  --shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-heavy: 0 8px 16px rgba(0, 0, 0, 0.2);
+  
+  /* Border Radius */
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --radius-large: 16px;
+  --radius-xl: 24px;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  
+  /* Typography */
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-heading: 'Poppins', var(--font-family-primary);
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+}
+
+/* Utility classes for easy color usage */
+.bg-primary { background-color: var(--primary-orange); }
+.bg-secondary { background-color: var(--primary-red); }
+.bg-accent { background-color: var(--secondary-yellow); }
+.bg-cream { background-color: var(--secondary-cream); }
+
+.text-primary { color: var(--primary-orange); }
+.text-secondary { color: var(--primary-red); }
+.text-accent { color: var(--secondary-yellow); }
+.text-dark { color: var(--neutral-dark); }
+.text-light { color: var(--neutral-medium); }
+
+.border-primary { border-color: var(--primary-orange); }
+.border-secondary { border-color: var(--primary-red); }
+.border-accent { border-color: var(--secondary-yellow); }
+
+/* Gradient utilities */
+.gradient-primary { background: var(--gradient-primary); }
+.gradient-secondary { background: var(--gradient-secondary); }
+.gradient-warm { background: var(--gradient-warm); }
+
+/* Scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
